@@ -1,0 +1,18 @@
+{
+  "name": "paquete-usuarios",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "esbuild src/index.jsx --bundle --format=esm --jsx=automatic --external:react --external:react/jsx-runtime --outfile=dist/index.js"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
